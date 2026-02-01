@@ -1,4 +1,4 @@
-package com.example.minesweeper_backend;
+package com.example.minesweeper.backend;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
